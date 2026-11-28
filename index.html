@@ -1,0 +1,122 @@
+<section class="orbex-hero">
+  <style>
+    .orbex-hero {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 88px 24px 96px;
+      background-color: #0b0e17;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      color: #f3f5f8;
+      box-sizing: border-box;
+    }
+
+    .orbex-hero *,
+    .orbex-hero *::before,
+    .orbex-hero *::after {
+      box-sizing: inherit;
+    }
+
+    .orbex-hero__badge {
+      display: inline-block;
+      padding: 7px 18px;
+      margin-bottom: 28px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      color: #38d2eb;
+      background-color: rgba(56, 210, 235, 0.08);
+      border: 1px solid rgba(56, 210, 235, 0.35);
+      border-radius: 9999px;
+    }
+
+    .orbex-hero__title {
+      max-width: 900px;
+      margin: 0 0 24px 0;
+      font-size: clamp(2.25rem, 4.6vw, 3.5rem);
+      font-weight: 700;
+      line-height: 1.14;
+      letter-spacing: -0.025em;
+      color: #f4f6f9;
+    }
+
+    .orbex-hero__subtitle {
+      max-width: 720px;
+      margin: 0 0 38px 0;
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.65;
+      color: #9aa3b2;
+    }
+
+    .orbex-hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .orbex-hero__btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 26px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .orbex-hero__btn--primary {
+      background-color: #2bc4df;
+      color: #07131a;
+      border: 1px solid #2bc4df;
+    }
+
+    .orbex-hero__btn--primary:hover {
+      background-color: #3ed2ec;
+      border-color: #3ed2ec;
+      transform: translateY(-1px);
+    }
+
+    .orbex-hero__btn--secondary {
+      background-color: rgba(255, 255, 255, 0.02);
+      color: #eef2f6;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .orbex-hero__btn--secondary:hover {
+      background-color: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+  </style>
+
+  <span class="orbex-hero__badge">Orbital Cloud Computing &amp; Infrastructure Brokerage</span>
+
+  <h1 class="orbex-hero__title">
+    Sell orbital computing power
+  </h1>
+
+  <p class="orbex-hero__subtitle">
+    Orbex purchases computing capacity wholesale from infrastructure operators and resells it as a service: GPU compute, data processing, storage, and dedicated allocations for universities, NewSpace companies, AI startups, and government customers.
+  </p>
+
+  <div class="orbex-hero__actions">
+    <a href="Orbital-Compute-OS-Platform.html" class="orbex-hero__btn orbex-hero__btn--primary">
+      See products
+    </a>
+    <a href="#careers" class="orbex-hero__btn orbex-hero__btn--secondary">
+      Join as sales representative
+    </a>
+  </div>
+</section>
