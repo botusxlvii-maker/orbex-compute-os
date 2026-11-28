@@ -1223,13 +1223,12 @@
     }
 
     function saveState() {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
-  fetch('/.netlify/functions/state', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(state)
-  }).catch(() => {});
-}}
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      fetch('/.netlify/functions/state', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(state)
+      }).catch(() => {});
     }
 
     function resetPlatformDemo() {
@@ -2053,16 +2052,16 @@
 
     renderAll();
 
-fetch('/.netlify/functions/state')
-  .then(r => r.ok ? r.json() : null)
-  .then(cloudState => {
-    if (cloudState && typeof cloudState === 'object') {
-      state = { ...JSON.parse(JSON.stringify(DEFAULT_STATE)), ...cloudState };
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
-      renderAll();
-    }
-  })
-  .catch(() => {});
+    fetch('/.netlify/functions/state')
+      .then(r => r.ok ? r.json() : null)
+      .then(cloudState => {
+        if (cloudState && typeof cloudState === 'object') {
+          state = { ...JSON.parse(JSON.stringify(DEFAULT_STATE)), ...cloudState };
+          try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+          renderAll();
+        }
+      })
+      .catch(() => {});
 
     startActiveBridge();
     const initialHash = window.location.hash.replace('#', '');
